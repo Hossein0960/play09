@@ -1,0 +1,91 @@
+<!doctype html>
+<html lang="fa" dir="rtl">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="theme-color" content="#f8f5ef" />
+    <title>رمان‌های مذهبی - آفلاین</title>
+    <link rel="manifest" href="manifest.webmanifest" />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body class="theme-classic-light">
+    <header class="app-header">
+      <div class="brand">
+        <div class="brand-mark" aria-hidden="true">
+          <svg viewBox="0 0 200 40" xmlns="http://www.w3.org/2000/svg">
+            <defs>
+              <linearGradient id="g1" x1="0" y1="0" x2="1" y2="1">
+                <stop offset="0%" stop-color="var(--accent)"/>
+                <stop offset="100%" stop-color="var(--muted)"/>
+              </linearGradient>
+            </defs>
+            <path d="M5 30 Q 35 5, 65 30 T 125 30 T 185 30" fill="none" stroke="url(#g1)" stroke-width="3" stroke-linecap="round"/>
+          </svg>
+        </div>
+        <div class="brand-text">
+          <h1>رمان‌های مذهبی</h1>
+          <p class="credit">نشان از من — سازنده: محمد حسین یزدانی</p>
+        </div>
+      </div>
+      <div class="header-actions">
+        <button id="openSettingsBtn" class="btn btn-ghost" aria-label="تنظیمات">⚙️ تنظیمات</button>
+      </div>
+    </header>
+
+    <main class="app-main">
+      <aside class="sidebar" id="sidebar">
+        <div class="sidebar-header">
+          <input id="searchInput" class="search" type="search" placeholder="جست‌وجو در عنوان رمان‌ها..." />
+        </div>
+        <nav id="novelList" class="novel-list" aria-label="فهرست رمان‌ها">
+          <!-- Filled by app.js -->
+        </nav>
+      </aside>
+
+      <section class="reader" id="reader">
+        <div class="reader-paper">
+          <article id="novelArticle">
+            <h2 id="novelTitle" class="novel-title">یک رمان را از فهرست انتخاب کنید</h2>
+            <div id="novelContent" class="novel-content">
+              <p>برای شروع مطالعه، از سمت راست یکی از رمان‌ها را انتخاب کنید. این برنامه کاملاً آفلاین است و می‌توانید تم رنگی و اندازهٔ قلم را از تنظیمات تغییر دهید.</p>
+            </div>
+          </article>
+        </div>
+      </section>
+    </main>
+
+    <footer class="app-footer">
+      <span>© <span id="year"></span> رمان‌های مذهبی — سازنده: محمد حسین یزدانی</span>
+    </footer>
+
+    <div id="settingsPanel" class="settings-panel" aria-hidden="true" role="dialog" aria-label="تنظیمات">
+      <div class="settings-content">
+        <div class="settings-header">
+          <h3>تنظیمات ظاهر</h3>
+          <button id="closeSettingsBtn" class="btn btn-ghost" aria-label="بستن">✖</button>
+        </div>
+
+        <div class="settings-section">
+          <h4>تم رنگی</h4>
+          <div id="themeGrid" class="theme-grid">
+            <!-- Filled by app.js with 10 themes -->
+          </div>
+        </div>
+
+        <div class="settings-section">
+          <h4>اندازهٔ قلم</h4>
+          <div class="font-controls">
+            <input id="fontSizeSlider" type="range" min="14" max="26" value="18" />
+            <span id="fontSizeValue">18px</span>
+          </div>
+        </div>
+
+        <div class="settings-footer">
+          <button id="resetSettingsBtn" class="btn">بازنشانی به پیش‌فرض</button>
+        </div>
+      </div>
+    </div>
+
+    <script src="app.js" type="module"></script>
+  </body>
+</html>

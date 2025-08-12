@@ -1,0 +1,12 @@
+{
+  "name": "رمان‌های مذهبی (آفلاین)",
+  "short_name": "رمان مذهبی",
+  "dir": "rtl",
+  "lang": "fa",
+  "display": "standalone",
+  "start_url": ".",
+  "scope": ".",
+  "theme_color": "#f8f5ef",
+  "background_color": "#f8f5ef",
+  "icons": []
+}
